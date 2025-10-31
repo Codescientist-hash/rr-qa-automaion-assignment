@@ -1,0 +1,36 @@
+What is your testing strategy?
+	I first reviewed and understood the requirement document. Then, I decided which type of testing to perform — API or UI. In my opinion, API testing should be the first priority because it helps identify bugs at the early stages of development.
+	After that, I was involved in the test design activity. Once that was completed, I started documenting my test cases. I then decided which framework to use (Robot Framework with Python) and began automating my test cases.
+
+Which cases did you generate? And why?
+	I have attached my test cases in the folder mentioned (API_Automation/movies_testcases). I have written positive test cases to ensure that the core functionality works as expected, and negative test cases to verify that the system throws appropriate exceptions when invalid inputs are provided. Additionally, I have included test cases for validating query parameters (pagination) and authentication scenarios.
+
+Information about the test automation framework (libraries used etc.)
+	I have utilized Python with Robot Framework for automation. I automated 27 test cases in the Movies test suite. For this, I used the Requests and JSONLibrary libraries in Robot Framework. In Python, I implemented a logger to capture execution logs, which are stored in the folder mentioned below(robot_. The corresponding test reports have also been attached.
+	Out of the 27 test cases, 16 passed and 10 failed. Among the failed cases, 5 are due to known issues, and the remaining require further debugging to identify the root cause.
+
+Explanation about how to run tests in your framework.
+	You can simply run the runner.py file to execute the script. If you want to run tests based on specific tags, you can specify the tag name (for example, Movies). Alternatively, you can pass None to execute all the test cases.
+	
+Which defects did you find?
+	Issue 1: When an invalid sort parameter is passed in the request, I expect the system to return a 400 Bad Request error. However, it is returning a 200 response code.
+		Request:
+			https://api.themoviedb.org/3/discover/movie?sort_by=unknown&api_key=add494e96808c55b3ee7f940c9d5e5b6
+
+	Issue 2: When an invalid year format (string) is provided in the request, I expect a 400 Bad Request response, but it is returning 200.
+		Request:
+			https://api.themoviedb.org/3/discover/movie?release_date.gte=abc&release_date.lte=cfg&api_key=add494e96808c55b3ee7f940c9d5e5b6
+
+	Issue 3: When invalid rating values (string) are provided in the request, I expect a 400 Bad Request response, but it is returning 200.
+		Request:
+			https://api.themoviedb.org/3/discover/movie?vote_average.gte=abc&vote_average.lte=abv&api_key=add494e96808c55b3ee7f940c9d5e5b6
+
+	Issue 4: Pagination is not working correctly for middle and last pages, even though those pages are displayed on the screen. The API returns the following response:
+		Request:	https://api.themoviedb.org/3/discover/movie?sort_by=popularity.desc&release_date.gte=1900-01-01&release_date.lte=2025-12-31&vote_average.gte=0&vote_average.lte=5&api_key=add494e96808c55b3ee7f940c9d5e5b6&page=624&with_genres=28
+		Response:
+
+			{
+				"success": false,
+				"status_code": 22,
+				"status_message": "Invalid page: Pages start at 1 and max at 500. They are expected to be an integer."
+			}
