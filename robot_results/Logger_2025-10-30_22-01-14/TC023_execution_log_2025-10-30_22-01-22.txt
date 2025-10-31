@@ -1,0 +1,41 @@
+2025-10-30 22:01:22,820  INFO: Started test case: TC023
+2025-10-30 22:01:22,821  INFO: Started keyword: ${response}    Send Get Request    ${session_name}    /search/movie?query=AfterBurn&api_key=add494e96808c55b3ee7f940c9d5e5b6
+2025-10-30 22:01:22,822  INFO: Started keyword: ${request_headers}    Create Dictionary    Content-Type=application/json
+2025-10-30 22:01:22,822  INFO: ${request_headers} = {'Content-Type': 'application/json'}
+2025-10-30 22:01:22,822  INFO: Ended keyword: ${request_headers}    Create Dictionary    Content-Type=application/json
+2025-10-30 22:01:22,824  INFO: Started keyword: Run Keyword If    '${authorization_key}' != 'None'    Set To Dictionary    ${request_headers}    Authorization=${authorization_key}
+2025-10-30 22:01:22,824  INFO: Ended keyword: Run Keyword If    '${authorization_key}' != 'None'    Set To Dictionary    ${request_headers}    Authorization=${authorization_key}
+2025-10-30 22:01:22,824  INFO: Started keyword: Run Keyword If    '${app_key}' != 'None'    Set To Dictionary    ${request_headers}    ${app_key}=${app_value}
+2025-10-30 22:01:22,824  INFO: Ended keyword: Run Keyword If    '${app_key}' != 'None'    Set To Dictionary    ${request_headers}    ${app_key}=${app_value}
+2025-10-30 22:01:22,825  INFO: Started keyword: ${response}    RequestsLibrary.GET On Session    alias=${session_name }    url=${uri}    headers=${request_headers}    expected_status=${response_code}
+2025-10-30 22:01:23,087  INFO: GET Request : url=https://api.themoviedb.org/3/search/movie?query=AfterBurn&api_key=add494e96808c55b3ee7f940c9d5e5b6 
+ path_url=/3/search/movie?query=AfterBurn&api_key=add494e96808c55b3ee7f940c9d5e5b6 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json'} 
+ body=None 
+ 
+2025-10-30 22:01:23,090  INFO: C:\Workspace\.venv\lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'api.themoviedb.org'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+2025-10-30 22:01:23,091  INFO: ${response} = <Response [200]>
+2025-10-30 22:01:23,091  INFO: Ended keyword: ${response}    RequestsLibrary.GET On Session    alias=${session_name }    url=${uri}    headers=${request_headers}    expected_status=${response_code}
+2025-10-30 22:01:23,091  INFO: Started keyword: Log    ${response.content}
+2025-10-30 22:01:23,094  INFO: Ended keyword: Log    ${response.content}
+2025-10-30 22:01:23,095  INFO: ${response} = <Response [200]>
+2025-10-30 22:01:23,095  INFO: Ended keyword: ${response}    Send Get Request    ${session_name}    /search/movie?query=AfterBurn&api_key=add494e96808c55b3ee7f940c9d5e5b6
+2025-10-30 22:01:23,096  INFO: Started keyword: Compare Schema    ${response.json()}    ${parent_dir_path}${tc_023_schema}
+2025-10-30 22:01:23,097  INFO: Started keyword: Run Keyword And Continue On Failure    Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:01:23,098  INFO: Started keyword: Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:01:23,108  INFO: Ended keyword: Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:01:23,108  INFO: Ended keyword: Run Keyword And Continue On Failure    Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:01:23,108  INFO: Ended keyword: Compare Schema    ${response.json()}    ${parent_dir_path}${tc_023_schema}
+2025-10-30 22:01:23,109  INFO: Started keyword: Compare JSON    ${parent_dir_path}${tc_023_json}    ${response.json()}
+2025-10-30 22:01:23,111  INFO: Started keyword: ${actual_json}    Load Json From File    ${actual_json}
+2025-10-30 22:01:23,112  INFO: ${actual_json} = {'page': 1, 'results': [{'adult': False, 'backdrop_path': '/kHOfxq7cMTXyLbj0UmdoGhT540O.jpg', 'genre_ids': [878, 28, 35], 'id': 507244, 'original_language': 'en', 'original_title': 'Afterburn', 'overv...
+2025-10-30 22:01:23,113  INFO: Ended keyword: ${actual_json}    Load Json From File    ${actual_json}
+2025-10-30 22:01:23,114  INFO: Started keyword: Remove From Dictionary    ${actual_json}    ${key}
+2025-10-30 22:01:23,114  INFO: Ended keyword: Remove From Dictionary    ${actual_json}    ${key}
+2025-10-30 22:01:23,115  INFO: Started keyword: Remove From Dictionary    ${expected_json}    ${key}
+2025-10-30 22:01:23,115  INFO: Ended keyword: Remove From Dictionary    ${expected_json}    ${key}
+2025-10-30 22:01:23,115  INFO: Started keyword: Dictionaries Should Be Equal    ${actual_json}    ${expected_json}
+2025-10-30 22:01:23,118  INFO: Ended keyword: Dictionaries Should Be Equal    ${actual_json}    ${expected_json}
+2025-10-30 22:01:23,118  INFO: Ended keyword: Compare JSON    ${parent_dir_path}${tc_023_json}    ${response.json()}
+2025-10-30 22:01:23,118  INFO: Ended test case: robot.running.TestCase(name='TC023')

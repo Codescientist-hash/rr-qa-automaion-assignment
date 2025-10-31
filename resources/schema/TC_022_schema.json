@@ -1,0 +1,24 @@
+{
+    "$schema": "http://json-schema.org/schema#",
+    "type": "object",
+    "properties": {
+        "page": {
+            "type": "integer"
+        },
+        "results": {
+            "type": "array"
+        },
+        "total_pages": {
+            "type": "integer"
+        },
+        "total_results": {
+            "type": "integer"
+        }
+    },
+    "required": [
+        "page",
+        "results",
+        "total_pages",
+        "total_results"
+    ]
+}

@@ -1,0 +1,41 @@
+2025-10-30 22:01:14,998  INFO: Started test case: TC001
+2025-10-30 22:01:14,999  INFO: Started keyword: ${response}    Send Get Request    ${session_name}    /discover/movie?sort_by=popularity.desc&api_key=add494e96808c55b3ee7f940c9d5e5b6
+2025-10-30 22:01:14,999  INFO: Started keyword: ${request_headers}    Create Dictionary    Content-Type=application/json
+2025-10-30 22:01:15,000  INFO: ${request_headers} = {'Content-Type': 'application/json'}
+2025-10-30 22:01:15,000  INFO: Ended keyword: ${request_headers}    Create Dictionary    Content-Type=application/json
+2025-10-30 22:01:15,010  INFO: Started keyword: Run Keyword If    '${authorization_key}' != 'None'    Set To Dictionary    ${request_headers}    Authorization=${authorization_key}
+2025-10-30 22:01:15,010  INFO: Ended keyword: Run Keyword If    '${authorization_key}' != 'None'    Set To Dictionary    ${request_headers}    Authorization=${authorization_key}
+2025-10-30 22:01:15,011  INFO: Started keyword: Run Keyword If    '${app_key}' != 'None'    Set To Dictionary    ${request_headers}    ${app_key}=${app_value}
+2025-10-30 22:01:15,011  INFO: Ended keyword: Run Keyword If    '${app_key}' != 'None'    Set To Dictionary    ${request_headers}    ${app_key}=${app_value}
+2025-10-30 22:01:15,011  INFO: Started keyword: ${response}    RequestsLibrary.GET On Session    alias=${session_name }    url=${uri}    headers=${request_headers}    expected_status=${response_code}
+2025-10-30 22:01:15,850  INFO: GET Request : url=https://api.themoviedb.org/3/discover/movie?sort_by=popularity.desc&api_key=add494e96808c55b3ee7f940c9d5e5b6 
+ path_url=/3/discover/movie?sort_by=popularity.desc&api_key=add494e96808c55b3ee7f940c9d5e5b6 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json'} 
+ body=None 
+ 
+2025-10-30 22:01:15,854  INFO: C:\Workspace\.venv\lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'api.themoviedb.org'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+2025-10-30 22:01:15,855  INFO: ${response} = <Response [200]>
+2025-10-30 22:01:15,855  INFO: Ended keyword: ${response}    RequestsLibrary.GET On Session    alias=${session_name }    url=${uri}    headers=${request_headers}    expected_status=${response_code}
+2025-10-30 22:01:15,856  INFO: Started keyword: Log    ${response.content}
+2025-10-30 22:01:15,861  INFO: Ended keyword: Log    ${response.content}
+2025-10-30 22:01:15,862  INFO: ${response} = <Response [200]>
+2025-10-30 22:01:15,862  INFO: Ended keyword: ${response}    Send Get Request    ${session_name}    /discover/movie?sort_by=popularity.desc&api_key=add494e96808c55b3ee7f940c9d5e5b6
+2025-10-30 22:01:15,862  INFO: Started keyword: Compare Schema    ${response.json()}    ${parent_dir_path}${tc_001_schema}
+2025-10-30 22:01:15,864  INFO: Started keyword: Run Keyword And Continue On Failure    Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:01:15,864  INFO: Started keyword: Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:01:15,875  INFO: Ended keyword: Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:01:15,875  INFO: Ended keyword: Run Keyword And Continue On Failure    Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:01:15,875  INFO: Ended keyword: Compare Schema    ${response.json()}    ${parent_dir_path}${tc_001_schema}
+2025-10-30 22:01:15,876  INFO: Started keyword: Compare JSON    ${parent_dir_path}${tc_001_json}    ${response.json()}
+2025-10-30 22:01:15,877  INFO: Started keyword: ${actual_json}    Load Json From File    ${actual_json}
+2025-10-30 22:01:15,877  INFO: ${actual_json} = {'page': 1, 'results': [{'adult': False, 'backdrop_path': '/xYI50zKRbX8pSul1x4zAMS6Tnl1.jpg', 'genre_ids': [], 'id': 1413602, 'original_language': 'en', 'original_title': 'WWE Raw on Netflix Premier P...
+2025-10-30 22:01:15,878  INFO: Ended keyword: ${actual_json}    Load Json From File    ${actual_json}
+2025-10-30 22:01:15,878  INFO: Started keyword: Remove From Dictionary    ${actual_json}    ${key}
+2025-10-30 22:01:15,878  INFO: Ended keyword: Remove From Dictionary    ${actual_json}    ${key}
+2025-10-30 22:01:15,878  INFO: Started keyword: Remove From Dictionary    ${expected_json}    ${key}
+2025-10-30 22:01:15,878  INFO: Ended keyword: Remove From Dictionary    ${expected_json}    ${key}
+2025-10-30 22:01:15,878  INFO: Started keyword: Dictionaries Should Be Equal    ${actual_json}    ${expected_json}
+2025-10-30 22:01:15,879  INFO: Ended keyword: Dictionaries Should Be Equal    ${actual_json}    ${expected_json}
+2025-10-30 22:01:15,879  INFO: Ended keyword: Compare JSON    ${parent_dir_path}${tc_001_json}    ${response.json()}
+2025-10-30 22:01:15,879  INFO: Ended test case: robot.running.TestCase(name='TC001')

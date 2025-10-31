@@ -1,0 +1,41 @@
+2025-10-30 22:01:18,711  INFO: Started test case: TC011
+2025-10-30 22:01:18,712  INFO: Started keyword: ${response}    Send Get Request    ${session_name}    /discover/movie?release_date.gte=1900-01-01&release_date.lte=2025-12-31&api_key=add494e96808c55b3ee7f940c9d5e5b6
+2025-10-30 22:01:18,713  INFO: Started keyword: ${request_headers}    Create Dictionary    Content-Type=application/json
+2025-10-30 22:01:18,713  INFO: ${request_headers} = {'Content-Type': 'application/json'}
+2025-10-30 22:01:18,714  INFO: Ended keyword: ${request_headers}    Create Dictionary    Content-Type=application/json
+2025-10-30 22:01:18,714  INFO: Started keyword: Run Keyword If    '${authorization_key}' != 'None'    Set To Dictionary    ${request_headers}    Authorization=${authorization_key}
+2025-10-30 22:01:18,715  INFO: Ended keyword: Run Keyword If    '${authorization_key}' != 'None'    Set To Dictionary    ${request_headers}    Authorization=${authorization_key}
+2025-10-30 22:01:18,715  INFO: Started keyword: Run Keyword If    '${app_key}' != 'None'    Set To Dictionary    ${request_headers}    ${app_key}=${app_value}
+2025-10-30 22:01:18,715  INFO: Ended keyword: Run Keyword If    '${app_key}' != 'None'    Set To Dictionary    ${request_headers}    ${app_key}=${app_value}
+2025-10-30 22:01:18,715  INFO: Started keyword: ${response}    RequestsLibrary.GET On Session    alias=${session_name }    url=${uri}    headers=${request_headers}    expected_status=${response_code}
+2025-10-30 22:01:18,965  INFO: GET Request : url=https://api.themoviedb.org/3/discover/movie?release_date.gte=1900-01-01&release_date.lte=2025-12-31&api_key=add494e96808c55b3ee7f940c9d5e5b6 
+ path_url=/3/discover/movie?release_date.gte=1900-01-01&release_date.lte=2025-12-31&api_key=add494e96808c55b3ee7f940c9d5e5b6 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json'} 
+ body=None 
+ 
+2025-10-30 22:01:18,968  INFO: C:\Workspace\.venv\lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'api.themoviedb.org'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+2025-10-30 22:01:18,968  INFO: ${response} = <Response [200]>
+2025-10-30 22:01:18,968  INFO: Ended keyword: ${response}    RequestsLibrary.GET On Session    alias=${session_name }    url=${uri}    headers=${request_headers}    expected_status=${response_code}
+2025-10-30 22:01:18,969  INFO: Started keyword: Log    ${response.content}
+2025-10-30 22:01:18,971  INFO: Ended keyword: Log    ${response.content}
+2025-10-30 22:01:18,971  INFO: ${response} = <Response [200]>
+2025-10-30 22:01:18,971  INFO: Ended keyword: ${response}    Send Get Request    ${session_name}    /discover/movie?release_date.gte=1900-01-01&release_date.lte=2025-12-31&api_key=add494e96808c55b3ee7f940c9d5e5b6
+2025-10-30 22:01:18,972  INFO: Started keyword: Compare Schema    ${response.json()}    ${parent_dir_path}${tc_011_schema}
+2025-10-30 22:01:18,973  INFO: Started keyword: Run Keyword And Continue On Failure    Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:01:18,973  INFO: Started keyword: Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:01:18,983  INFO: Ended keyword: Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:01:18,983  INFO: Ended keyword: Run Keyword And Continue On Failure    Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:01:18,983  INFO: Ended keyword: Compare Schema    ${response.json()}    ${parent_dir_path}${tc_011_schema}
+2025-10-30 22:01:18,984  INFO: Started keyword: Compare JSON    ${parent_dir_path}${tc_011_json}    ${response.json()}
+2025-10-30 22:01:18,985  INFO: Started keyword: ${actual_json}    Load Json From File    ${actual_json}
+2025-10-30 22:01:18,986  INFO: ${actual_json} = {'page': 1, 'results': [{'adult': False, 'backdrop_path': '/kHOfxq7cMTXyLbj0UmdoGhT540O.jpg', 'genre_ids': [878, 28, 35], 'id': 507244, 'original_language': 'en', 'original_title': 'Afterburn', 'overv...
+2025-10-30 22:01:18,986  INFO: Ended keyword: ${actual_json}    Load Json From File    ${actual_json}
+2025-10-30 22:01:18,986  INFO: Started keyword: Remove From Dictionary    ${actual_json}    ${key}
+2025-10-30 22:01:18,986  INFO: Ended keyword: Remove From Dictionary    ${actual_json}    ${key}
+2025-10-30 22:01:18,987  INFO: Started keyword: Remove From Dictionary    ${expected_json}    ${key}
+2025-10-30 22:01:18,987  INFO: Ended keyword: Remove From Dictionary    ${expected_json}    ${key}
+2025-10-30 22:01:18,987  INFO: Started keyword: Dictionaries Should Be Equal    ${actual_json}    ${expected_json}
+2025-10-30 22:01:18,987  INFO: Ended keyword: Dictionaries Should Be Equal    ${actual_json}    ${expected_json}
+2025-10-30 22:01:18,987  INFO: Ended keyword: Compare JSON    ${parent_dir_path}${tc_011_json}    ${response.json()}
+2025-10-30 22:01:18,988  INFO: Ended test case: robot.running.TestCase(name='TC011')

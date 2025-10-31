@@ -1,0 +1,27 @@
+2025-10-30 22:01:42,608  INFO: Started test case: TC012
+2025-10-30 22:01:42,608  INFO: Started keyword: ${response}    Send Get Request    ${session_name}    /discover/movie?release_date.gte=abc&release_date.lte=cfg&api_key=add494e96808c55b3ee7f940c9d5e5b6    400
+2025-10-30 22:01:42,609  INFO: Started keyword: ${request_headers}    Create Dictionary    Content-Type=application/json
+2025-10-30 22:01:42,609  INFO: ${request_headers} = {'Content-Type': 'application/json'}
+2025-10-30 22:01:42,610  INFO: Ended keyword: ${request_headers}    Create Dictionary    Content-Type=application/json
+2025-10-30 22:01:42,621  INFO: Started keyword: Run Keyword If    '${authorization_key}' != 'None'    Set To Dictionary    ${request_headers}    Authorization=${authorization_key}
+2025-10-30 22:01:42,622  INFO: Ended keyword: Run Keyword If    '${authorization_key}' != 'None'    Set To Dictionary    ${request_headers}    Authorization=${authorization_key}
+2025-10-30 22:01:42,622  INFO: Started keyword: Run Keyword If    '${app_key}' != 'None'    Set To Dictionary    ${request_headers}    ${app_key}=${app_value}
+2025-10-30 22:01:42,622  INFO: Ended keyword: Run Keyword If    '${app_key}' != 'None'    Set To Dictionary    ${request_headers}    ${app_key}=${app_value}
+2025-10-30 22:01:42,623  INFO: Started keyword: ${response}    RequestsLibrary.GET On Session    alias=${session_name }    url=${uri}    headers=${request_headers}    expected_status=${response_code}
+2025-10-30 22:01:43,118  INFO: GET Request : url=https://api.themoviedb.org/3/discover/movie?release_date.gte=abc&release_date.lte=cfg&api_key=add494e96808c55b3ee7f940c9d5e5b6 
+ path_url=/3/discover/movie?release_date.gte=abc&release_date.lte=cfg&api_key=add494e96808c55b3ee7f940c9d5e5b6 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json'} 
+ body=None 
+ 
+2025-10-30 22:01:43,126  INFO: C:\Workspace\.venv\lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'api.themoviedb.org'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+2025-10-30 22:01:43,126  CRITICAL: Url: https://api.themoviedb.org/3/discover/movie?release_date.gte=abc&release_date.lte=cfg&api_key=add494e96808c55b3ee7f940c9d5e5b6 Expected status: 200 != 400
+2025-10-30 22:01:43,127  INFO: Ended keyword: ${response}    RequestsLibrary.GET On Session    alias=${session_name }    url=${uri}    headers=${request_headers}    expected_status=${response_code}
+2025-10-30 22:01:43,128  INFO: Started keyword: Log    ${response.content}
+2025-10-30 22:01:43,128  INFO: Ended keyword: Log    ${response.content}
+2025-10-30 22:01:43,129  INFO: Ended keyword: ${response}    Send Get Request    ${session_name}    /discover/movie?release_date.gte=abc&release_date.lte=cfg&api_key=add494e96808c55b3ee7f940c9d5e5b6    400
+2025-10-30 22:01:43,130  INFO: Started keyword: Compare Schema    ${response.json()}    ${parent_dir_path}${tc_012_schema}
+2025-10-30 22:01:43,130  INFO: Ended keyword: Compare Schema    ${response.json()}    ${parent_dir_path}${tc_012_schema}
+2025-10-30 22:01:43,131  INFO: Started keyword: Compare JSON    ${parent_dir_path}${tc_012_json}    ${response.json()}
+2025-10-30 22:01:43,131  INFO: Ended keyword: Compare JSON    ${parent_dir_path}${tc_012_json}    ${response.json()}
+2025-10-30 22:01:43,132  INFO: Ended test case: robot.running.TestCase(name='TC012')

@@ -1,0 +1,402 @@
+{
+    "page": 1,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/ygOR390GzOX5Quv0kAAcUNDG7fp.jpg",
+            "genre_ids": [
+                12,
+                28,
+                27
+            ],
+            "id": 1511789,
+            "original_language": "en",
+            "original_title": "Captain Hook - The Cursed Tides",
+            "overview": "In the aftermath of a devastating defeat by his archnemesis Admiral Smee, the notorious Captain James Hook finds refuge in the coastal town of Eldritch Landing, where he forms an unlikely alliance with Silas Blackweather, a local blacksmith seeking retribution for his sister's murder. As they evade Smee's Redcoat Soldiers in the island's dense woodland, ruthless sword fights, ancient curses and conflicting motives will challenge their shared quest for revenge. Together, Hook and Silas navigate uncharted waters to confront the treacherous Admiral Smee, embarking on a journey that will redefine Captain Hook's enduring legacy.",
+            "popularity": 231.535,
+            "poster_path": "/bcP7FtskwsNp1ikpMQJzDPjofP5.jpg",
+            "release_date": "2025-07-11",
+            "title": "Captain Hook - The Cursed Tides",
+            "video": false,
+            "vote_average": 4.9,
+            "vote_count": 29
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/42xAe6kVeTjml9Tww6vRoWa5tay.jpg",
+            "genre_ids": [
+                28,
+                18,
+                53
+            ],
+            "id": 861451,
+            "original_language": "kn",
+            "original_title": "Martin",
+            "overview": "Martin revolves around Lt. Brigadier Arjun Saxena, whose journey takes him from Pakistan to India to discover his real identity and fight against black market dealers, who are involved with terrorists to orchestrate massive attacks in the country.",
+            "popularity": 180.4901,
+            "poster_path": "/bYe2ZjUhb4Kje0BpWE6kN34u2hv.jpg",
+            "release_date": "2024-10-11",
+            "title": "Martin",
+            "video": false,
+            "vote_average": 3.385,
+            "vote_count": 13
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/e0Z7TWHJrd7vk4kKS9HoxmHaake.jpg",
+            "genre_ids": [
+                28,
+                878
+            ],
+            "id": 1242898,
+            "original_language": "en",
+            "original_title": "Predator: Badlands",
+            "overview": "Cast out from his clan, a young Predator finds an unlikely ally in a damaged android and embarks on a treacherous journey in search of the ultimate adversary.",
+            "popularity": 43.2206,
+            "poster_path": "/pHpq9yNUIo6aDoCXEBzjSolywgz.jpg",
+            "release_date": "2025-11-05",
+            "title": "Predator: Badlands",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gZF6fDtE71Fi3AGcF0PSQAxCgE3.jpg",
+            "genre_ids": [
+                28
+            ],
+            "id": 1552819,
+            "original_language": "zh",
+            "original_title": "Assassin",
+            "overview": "",
+            "popularity": 33.5331,
+            "poster_path": "/fLRCNUz3MsnC0MdhaWpw3hp4Eye.jpg",
+            "release_date": "2025-09-26",
+            "title": "Assassin",
+            "video": false,
+            "vote_average": 4.375,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iZcknWnGqXNJFEb9YrxT7q21KJ.jpg",
+            "genre_ids": [
+                28,
+                36,
+                12
+            ],
+            "id": 30484,
+            "original_language": "en",
+            "original_title": "Warrior Queen",
+            "overview": "In ancient Pompeii, slaves are bought and sold for household chores and sex. A mysterious queen moves among the elite, meantime secretly helping the slaves to escape. Eventually her life is also in jeopardy, and as the volcano erupts she and the slaves attempt to escape while being chased by the military.",
+            "popularity": 17.2931,
+            "poster_path": "/P0j17mJRpSIZOglbtPkakHSD1S.jpg",
+            "release_date": "1987-01-26",
+            "title": "Warrior Queen",
+            "video": false,
+            "vote_average": 3.5,
+            "vote_count": 32
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ewKj6xpw29HrnLq4j5jN3kOj1pP.jpg",
+            "genre_ids": [
+                28,
+                53,
+                878
+            ],
+            "id": 798645,
+            "original_language": "en",
+            "original_title": "The Running Man",
+            "overview": "Desperate to save his sick daughter, working-class Ben Richards is convinced by The Running Man's charming but ruthless producer to enter the deadly competition game as a last resort. But Ben's defiance, instincts, and grit turn him into an unexpected fan favorite - and a threat to the entire system. As ratings skyrocket, so does the danger, and Ben must outwit not just the Hunters, but a nation addicted to watching him fall.",
+            "popularity": 15.988,
+            "poster_path": "/bnGKTYXVkQp0TKWRfAvTTY1y2XC.jpg",
+            "release_date": "2025-11-12",
+            "title": "The Running Man",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sv76bYw2bxpo2eDri6eccKuqnnu.jpg",
+            "genre_ids": [
+                28,
+                80
+            ],
+            "id": 1307363,
+            "original_language": "zh",
+            "original_title": "\u72d9\u51fb\u7cbe\u82f1\u4e4b\u7eb3\u7c73\u5371\u673a",
+            "overview": "Terrorists in the State of S have hijacked a large number of nanobots, which are breakthrough medical nanobots developed by top scientists from many countries around the world, capable of giving countless patients a new life. The terrorists want to use it to achieve the purpose of rebellion to seize power,",
+            "popularity": 15.3799,
+            "poster_path": "/ga1MeQC4QTdDBebe9v3FNxhjYkL.jpg",
+            "release_date": "2024-06-22",
+            "title": "Sniper Elite: Nano Crisis",
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eezI7a6PBPInXZVlFxBVaIc0iMc.jpg",
+            "genre_ids": [
+                28,
+                53,
+                18,
+                80
+            ],
+            "id": 758923,
+            "original_language": "hi",
+            "original_title": "\u092c\u093e\u0918\u0940 \u096a",
+            "overview": "After waking up from a coma, a grieving man sets out to uncover the truth about his missing girlfriend.",
+            "popularity": 14.0641,
+            "poster_path": "/u2YEFW5o2Y7RAw2K4hSA4TEXF3Q.jpg",
+            "release_date": "2025-09-05",
+            "title": "Baaghi 4",
+            "video": false,
+            "vote_average": 4.9,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                14,
+                28,
+                35
+            ],
+            "id": 416093,
+            "original_language": "en",
+            "original_title": "\u9739\u9742\u5c0f\u5b50\u4e4b\u864e\u9189\u9f8d\u9a30",
+            "overview": "Three young martial artists travel to the big city to retrieve a sacred statue that was stolen by ninjas for a criminal gang.",
+            "popularity": 12.085,
+            "poster_path": "/iTQucP327DVjaU9LjfkznYvLecg.jpg",
+            "release_date": "1992-01-31",
+            "title": "Thunder Ninja Kids in the Golden Adventure",
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3IcJRIjMo4G1A6HtCHiKCUAyfIw.jpg",
+            "genre_ids": [
+                27,
+                28,
+                878
+            ],
+            "id": 1032448,
+            "original_language": "en",
+            "original_title": "Jurassic Triangle",
+            "overview": "A group of colleagues crash land on a mysterious island that they cannot escape. They discover they are not alone when they encounter an array of blood thirsty creatures and dinosaurs out to get them. Will they survive the island?",
+            "popularity": 10.521,
+            "poster_path": "/yLxLz8RHiOLtNvKCtJYQgDFXqBU.jpg",
+            "release_date": "2024-02-13",
+            "title": "Jurassic Triangle",
+            "video": false,
+            "vote_average": 2.6,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rpOqHZMNIaI4qP4r7nw1B7oA0mx.jpg",
+            "genre_ids": [
+                28,
+                878,
+                12
+            ],
+            "id": 415,
+            "original_language": "en",
+            "original_title": "Batman & Robin",
+            "overview": "Batman and his sidekick Robin attempt to the foil the sinister schemes of a deranged set of new villains, most notably the melancholy Mr. Freeze, who wants to make Gotham City into an arctic region, and the sultry Poison Ivy, a botanical femme fatale. As the Dynamic Duo contend with these bad guys, a third hero, Batgirl, joins the ranks of the city's crime-fighters.",
+            "popularity": 9.334,
+            "poster_path": "/i7hEUpDuMN2LOrCEifFyGSHZQSY.jpg",
+            "release_date": "1997-06-20",
+            "title": "Batman & Robin",
+            "video": false,
+            "vote_average": 4.384,
+            "vote_count": 5232
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5VY1i8ET5xUeg0zEEwNjFfWYJJF.jpg",
+            "genre_ids": [
+                28,
+                53
+            ],
+            "id": 977294,
+            "original_language": "en",
+            "original_title": "Tin Soldier",
+            "overview": "An ex-special forces operative seeks revenge against a cult leader who has corrupted his former comrades, the Shinjas. This leader, known as The Bokushi, promises veterans a purpose and protection, but is revealed to be a destructive influence. The ex-soldier, Nash Cavanaugh, joins forces with military operative Emmanuel Ashburn to infiltrate the Bokushi's fortress and expose his reign of terror",
+            "popularity": 8.9633,
+            "poster_path": "/lFFDrFLXywFhy6khHes1LCFVMsL.jpg",
+            "release_date": "2025-05-22",
+            "title": "Tin Soldier",
+            "video": false,
+            "vote_average": 4.7,
+            "vote_count": 85
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aYwd43E8aq2fQiak0SU8dbCjyZ5.jpg",
+            "genre_ids": [
+                28,
+                10752
+            ],
+            "id": 1223601,
+            "original_language": "fi",
+            "original_title": "Sisu 2",
+            "overview": "Returning to the house where his family was brutally murdered during the war, 'the man who refuses to die' dismantles it, loads it on a truck, and is determined to rebuild it somewhere safe in their honor. When the Red Army commander who killed his family comes back hellbent on finishing the job, a relentless, eye-popping cross-country chase ensues \u2014 a fight to the death.",
+            "popularity": 9.3737,
+            "poster_path": "/7vqxJA6jQP3x0gfF3otdWlJgFuF.jpg",
+            "release_date": "2025-10-21",
+            "title": "Sisu: Road to Revenge",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gU5cR9LKtDD8YvzE7T7GvmzCEAA.jpg",
+            "genre_ids": [
+                28,
+                12,
+                14
+            ],
+            "id": 10196,
+            "original_language": "en",
+            "original_title": "The Last Airbender",
+            "overview": "The story follows the adventures of Aang, a young successor to a long line of Avatars, who must put his childhood ways aside and stop the Fire Nation from enslaving the Water, Earth and Air nations.",
+            "popularity": 9.007,
+            "poster_path": "/kl9JJ8288bNsY8oqT1SpQh1w2mb.jpg",
+            "release_date": "2010-06-30",
+            "title": "The Last Airbender",
+            "video": false,
+            "vote_average": 4.6,
+            "vote_count": 4124
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xAF1Q762bDdxzHOIvc0xA5EuMRb.jpg",
+            "genre_ids": [
+                28,
+                14,
+                878
+            ],
+            "id": 9823,
+            "original_language": "en",
+            "original_title": "Mortal Kombat: Annihilation",
+            "overview": "A group of heroic warriors has only six days to save the planet in \"Mortal Kombat Annihilation.\" To succeed they must survive the most spectacular series of challenges any human, or god, has ever encountered as they battle an evil warlord bent on taking control of Earth.",
+            "popularity": 7.9346,
+            "poster_path": "/ttryglcY2osWZE3sRYBf3ewTZsW.jpg",
+            "release_date": "1997-11-11",
+            "title": "Mortal Kombat: Annihilation",
+            "video": false,
+            "vote_average": 4.514,
+            "vote_count": 1263
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c5DM1U0dAOG4MGZ8WYIxeZ3qSLE.jpg",
+            "genre_ids": [
+                28,
+                35
+            ],
+            "id": 1252168,
+            "original_language": "en",
+            "original_title": "Snow White and the 7 Samurai",
+            "overview": "Left for dead by her rich and powerful stepmother, Snow White is taken in by a team of assassins who train her in their ways of fighting. As her stepmother becomes more and more powerful, Snow White and the samurai take up arms to topple her once and for all.",
+            "popularity": 8.0607,
+            "poster_path": "/s9Ztg1Z2c2r8YsRH10H8oM3LUIK.jpg",
+            "release_date": "2024-03-01",
+            "title": "Snow White and the 7 Samurai",
+            "video": false,
+            "vote_average": 3.6,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gtKglOSEq3d4MgQE4VsrT1sRkd0.jpg",
+            "genre_ids": [
+                16,
+                28
+            ],
+            "id": 1539104,
+            "original_language": "ja",
+            "original_title": "\u5287\u5834\u7248 \u546a\u8853\u5efb\u6226\u300c\u6e0b\u8c37\u4e8b\u5909 \u7279\u5225\u7de8\u96c6\u7248\u300d\u00d7\u300c\u6b7b\u6ec5\u56de\u6e38 \u5148\u884c\u4e0a\u6620\u300d",
+            "overview": "A veil abruptly descends over the busy Shibuya area amid the bustling Halloween crowds, trapping countless civilians inside. Satoru Gojo, the strongest jujutsu sorcerer, steps into the chaos. But lying in wait are curse users and spirits scheming to seal him away. Yuji Itadori, accompanied by his classmates and other top-tier jujutsu sorcerers, enters the fray in an unprecedented clash of curses \u2014 the Shibuya Incident. In the aftermath, ten colonies across Japan are transformed into dens of curses in a plan orchestrated by Noritoshi Kamo. As the deadly Culling Game starts, Special Grade sorcerer Yuta Okkotsu is assigned to carry out Yuji's execution for his perceived crimes. A compilation movie of Shibuya Incident including the first two episodes of the Culling Games arc.",
+            "popularity": 9.8798,
+            "poster_path": "/tc7RrVW5FGvyO2tsgW6LIN1esHI.jpg",
+            "release_date": "2025-11-07",
+            "title": "JUJUTSU KAISEN: Execution -Shibuya Incident x The Culling Game Begins-",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mFhz8N5lyficOCh9tA7pSebOdMw.jpg",
+            "genre_ids": [
+                28,
+                12,
+                14,
+                878
+            ],
+            "id": 13486,
+            "original_language": "en",
+            "original_title": "The Scorpion King 2: Rise of a Warrior",
+            "overview": "The heroic tale of young Mathayus and his relentless quest for justice against an evil and powerful villain, King Sargon. Mathayus faces heart-stopping tribulations during his adventurous, odds-defying trajectory toward his ultimate destiny: becoming the formidable warrior king of an ancient desert empire.",
+            "popularity": 17.9228,
+            "poster_path": "/osZ6HJJBPwptZLTXFYbGQ0Jc7WB.jpg",
+            "release_date": "2008-07-19",
+            "title": "The Scorpion King 2: Rise of a Warrior",
+            "video": false,
+            "vote_average": 4.742,
+            "vote_count": 608
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dZn66IIpFvamJ0prsku0zfoEQ54.jpg",
+            "genre_ids": [
+                28,
+                12,
+                878,
+                27
+            ],
+            "id": 46522,
+            "original_language": "en",
+            "original_title": "The Aftermath",
+            "overview": "After a lengthy space mission, two astronauts (Steve Barkett and Larry Latham) return to an Earth transformed by nuclear war. As renegade gangs and mutants rule Los Angeles, the astronauts join two pretty women and a couple of kids in a growing resistance movement. This sci-fi adventure follows the men as they battle bell-bottomed biker leader Cutter and his brutal gang.",
+            "popularity": 7.3012,
+            "poster_path": "/lR7H61fx5Mn9cUq8oqT1moDBgxK.jpg",
+            "release_date": "1982-03-22",
+            "title": "The Aftermath",
+            "video": false,
+            "vote_average": 3.978,
+            "vote_count": 45
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7TJjD2X9GTEqyLVIJKLS85J2V47.jpg",
+            "genre_ids": [
+                53,
+                28,
+                80
+            ],
+            "id": 28322,
+            "original_language": "it",
+            "original_title": "Vacanze per un massacro",
+            "overview": "An escaped convicted murderer invades the cottage of a man, his wife and the wife's sister, whereupon he proceeds to torment this already dysfunctional trio with rape and violence.",
+            "popularity": 10.0019,
+            "poster_path": "/gV0J0Fqw2mYMtQbzb0ruxv9MAeZ.jpg",
+            "release_date": "1980-03-20",
+            "title": "Madness",
+            "video": false,
+            "vote_average": 4.771,
+            "vote_count": 24
+        }
+    ],
+    "total_pages": 1249,
+    "total_results": 24970
+}

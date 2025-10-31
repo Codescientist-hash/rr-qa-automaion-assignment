@@ -1,0 +1,41 @@
+2025-10-30 22:01:18,008  INFO: Started test case: TC009
+2025-10-30 22:01:18,009  INFO: Started keyword: ${response}    Send Get Request    ${session_name}    /tv/top_rated?api_key=add494e96808c55b3ee7f940c9d5e5b6
+2025-10-30 22:01:18,009  INFO: Started keyword: ${request_headers}    Create Dictionary    Content-Type=application/json
+2025-10-30 22:01:18,010  INFO: ${request_headers} = {'Content-Type': 'application/json'}
+2025-10-30 22:01:18,010  INFO: Ended keyword: ${request_headers}    Create Dictionary    Content-Type=application/json
+2025-10-30 22:01:18,011  INFO: Started keyword: Run Keyword If    '${authorization_key}' != 'None'    Set To Dictionary    ${request_headers}    Authorization=${authorization_key}
+2025-10-30 22:01:18,011  INFO: Ended keyword: Run Keyword If    '${authorization_key}' != 'None'    Set To Dictionary    ${request_headers}    Authorization=${authorization_key}
+2025-10-30 22:01:18,011  INFO: Started keyword: Run Keyword If    '${app_key}' != 'None'    Set To Dictionary    ${request_headers}    ${app_key}=${app_value}
+2025-10-30 22:01:18,011  INFO: Ended keyword: Run Keyword If    '${app_key}' != 'None'    Set To Dictionary    ${request_headers}    ${app_key}=${app_value}
+2025-10-30 22:01:18,011  INFO: Started keyword: ${response}    RequestsLibrary.GET On Session    alias=${session_name }    url=${uri}    headers=${request_headers}    expected_status=${response_code}
+2025-10-30 22:01:18,280  INFO: GET Request : url=https://api.themoviedb.org/3/tv/top_rated?api_key=add494e96808c55b3ee7f940c9d5e5b6 
+ path_url=/3/tv/top_rated?api_key=add494e96808c55b3ee7f940c9d5e5b6 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json'} 
+ body=None 
+ 
+2025-10-30 22:01:18,283  INFO: C:\Workspace\.venv\lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'api.themoviedb.org'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+2025-10-30 22:01:18,284  INFO: ${response} = <Response [200]>
+2025-10-30 22:01:18,284  INFO: Ended keyword: ${response}    RequestsLibrary.GET On Session    alias=${session_name }    url=${uri}    headers=${request_headers}    expected_status=${response_code}
+2025-10-30 22:01:18,284  INFO: Started keyword: Log    ${response.content}
+2025-10-30 22:01:18,286  INFO: Ended keyword: Log    ${response.content}
+2025-10-30 22:01:18,287  INFO: ${response} = <Response [200]>
+2025-10-30 22:01:18,287  INFO: Ended keyword: ${response}    Send Get Request    ${session_name}    /tv/top_rated?api_key=add494e96808c55b3ee7f940c9d5e5b6
+2025-10-30 22:01:18,287  INFO: Started keyword: Compare Schema    ${response.json()}    ${parent_dir_path}${tc_009_schema}
+2025-10-30 22:01:18,289  INFO: Started keyword: Run Keyword And Continue On Failure    Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:01:18,290  INFO: Started keyword: Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:01:18,299  INFO: Ended keyword: Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:01:18,299  INFO: Ended keyword: Run Keyword And Continue On Failure    Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:01:18,299  INFO: Ended keyword: Compare Schema    ${response.json()}    ${parent_dir_path}${tc_009_schema}
+2025-10-30 22:01:18,299  INFO: Started keyword: Compare JSON    ${parent_dir_path}${tc_009_json}    ${response.json()}
+2025-10-30 22:01:18,301  INFO: Started keyword: ${actual_json}    Load Json From File    ${actual_json}
+2025-10-30 22:01:18,302  INFO: ${actual_json} = {'page': 1, 'results': [{'adult': False, 'backdrop_path': '/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg', 'genre_ids': [18, 80], 'id': 1396, 'origin_country': ['US'], 'original_language': 'en', 'original_name': '...
+2025-10-30 22:01:18,303  INFO: Ended keyword: ${actual_json}    Load Json From File    ${actual_json}
+2025-10-30 22:01:18,303  INFO: Started keyword: Remove From Dictionary    ${actual_json}    ${key}
+2025-10-30 22:01:18,303  INFO: Ended keyword: Remove From Dictionary    ${actual_json}    ${key}
+2025-10-30 22:01:18,303  INFO: Started keyword: Remove From Dictionary    ${expected_json}    ${key}
+2025-10-30 22:01:18,303  INFO: Ended keyword: Remove From Dictionary    ${expected_json}    ${key}
+2025-10-30 22:01:18,304  INFO: Started keyword: Dictionaries Should Be Equal    ${actual_json}    ${expected_json}
+2025-10-30 22:01:18,304  INFO: Ended keyword: Dictionaries Should Be Equal    ${actual_json}    ${expected_json}
+2025-10-30 22:01:18,304  INFO: Ended keyword: Compare JSON    ${parent_dir_path}${tc_009_json}    ${response.json()}
+2025-10-30 22:01:18,304  INFO: Ended test case: robot.running.TestCase(name='TC009')

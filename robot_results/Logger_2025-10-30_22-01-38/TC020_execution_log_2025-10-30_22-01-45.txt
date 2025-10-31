@@ -1,0 +1,32 @@
+2025-10-30 22:01:45,130  INFO: Started test case: TC020
+2025-10-30 22:01:45,130  INFO: Started keyword: ${response}    Send Get Request    ${session_name}    /discover/movie?sort_by=popularity.desc&release_date.gte=1900-01-01&release_date.lte=2025-12-31&vote_average.gte=0&vote_average.lte=5&api_key=add494e96808c55b3ee7f940c9d5e5b6&page=1249&with_genres=28
+2025-10-30 22:01:45,131  INFO: Started keyword: ${request_headers}    Create Dictionary    Content-Type=application/json
+2025-10-30 22:01:45,131  INFO: ${request_headers} = {'Content-Type': 'application/json'}
+2025-10-30 22:01:45,144  INFO: Ended keyword: ${request_headers}    Create Dictionary    Content-Type=application/json
+2025-10-30 22:01:45,145  INFO: Started keyword: Run Keyword If    '${authorization_key}' != 'None'    Set To Dictionary    ${request_headers}    Authorization=${authorization_key}
+2025-10-30 22:01:45,145  INFO: Ended keyword: Run Keyword If    '${authorization_key}' != 'None'    Set To Dictionary    ${request_headers}    Authorization=${authorization_key}
+2025-10-30 22:01:45,145  INFO: Started keyword: Run Keyword If    '${app_key}' != 'None'    Set To Dictionary    ${request_headers}    ${app_key}=${app_value}
+2025-10-30 22:01:45,145  INFO: Ended keyword: Run Keyword If    '${app_key}' != 'None'    Set To Dictionary    ${request_headers}    ${app_key}=${app_value}
+2025-10-30 22:01:45,146  INFO: Started keyword: ${response}    RequestsLibrary.GET On Session    alias=${session_name }    url=${uri}    headers=${request_headers}    expected_status=${response_code}
+2025-10-30 22:01:45,575  INFO: GET Request : url=https://api.themoviedb.org/3/discover/movie?sort_by=popularity.desc&release_date.gte=1900-01-01&release_date.lte=2025-12-31&vote_average.gte=0&vote_average.lte=5&api_key=add494e96808c55b3ee7f940c9d5e5b6&page=1249&with_genres=28 
+ path_url=/3/discover/movie?sort_by=popularity.desc&release_date.gte=1900-01-01&release_date.lte=2025-12-31&vote_average.gte=0&vote_average.lte=5&api_key=add494e96808c55b3ee7f940c9d5e5b6&page=1249&with_genres=28 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json'} 
+ body=None 
+ 
+2025-10-30 22:01:45,576  INFO: GET Response : url=https://api.themoviedb.org/3/discover/movie?sort_by=popularity.desc&release_date.gte=1900-01-01&release_date.lte=2025-12-31&vote_average.gte=0&vote_average.lte=5&api_key=add494e96808c55b3ee7f940c9d5e5b6&page=1249&with_genres=28 
+ status=400, reason=Bad Request 
+ headers={'Content-Type': 'application/json;charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Date': 'Thu, 30 Oct 2025 16:31:45 GMT', 'Content-Encoding': 'gzip', 'Server': 'openresty', 'x-az': 'us-east-1b', 'x-task-id': 'e9b89290e2f94143a184524f65ce0e29', 'Vary': 'accept-encoding, Origin', 'X-Cache': 'Error from cloudfront', 'Via': '1.1 5c1885c658502974a9d979dee445d948.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'VIE50-P4', 'Alt-Svc': 'h3=":443"; ma=86400', 'X-Amz-Cf-Id': 'GL_5WluoxnptA45gZFcQXCfQoBuTCKdkUK6tfK6DCeYHywUEEXsG8Q=='} 
+ body={"success":false,"status_code":22,"status_message":"Invalid page: Pages start at 1 and max at 500. They are expected to be an integer."} 
+ 
+2025-10-30 22:01:45,576  INFO: C:\Workspace\.venv\lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'api.themoviedb.org'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+2025-10-30 22:01:45,577  CRITICAL: Url: https://api.themoviedb.org/3/discover/movie?sort_by=popularity.desc&release_date.gte=1900-01-01&release_date.lte=2025-12-31&vote_average.gte=0&vote_average.lte=5&api_key=add494e96808c55b3ee7f940c9d5e5b6&page=1249&with_genres=28 Expected status: 400 != 200
+2025-10-30 22:01:45,578  INFO: Ended keyword: ${response}    RequestsLibrary.GET On Session    alias=${session_name }    url=${uri}    headers=${request_headers}    expected_status=${response_code}
+2025-10-30 22:01:45,579  INFO: Started keyword: Log    ${response.content}
+2025-10-30 22:01:45,579  INFO: Ended keyword: Log    ${response.content}
+2025-10-30 22:01:45,579  INFO: Ended keyword: ${response}    Send Get Request    ${session_name}    /discover/movie?sort_by=popularity.desc&release_date.gte=1900-01-01&release_date.lte=2025-12-31&vote_average.gte=0&vote_average.lte=5&api_key=add494e96808c55b3ee7f940c9d5e5b6&page=1249&with_genres=28
+2025-10-30 22:01:45,580  INFO: Started keyword: Compare Schema    ${response.json()}    ${parent_dir_path}${tc_020_schema}
+2025-10-30 22:01:45,580  INFO: Ended keyword: Compare Schema    ${response.json()}    ${parent_dir_path}${tc_020_schema}
+2025-10-30 22:01:45,580  INFO: Started keyword: Compare JSON    ${parent_dir_path}${tc_020_json}    ${response.json()}
+2025-10-30 22:01:45,580  INFO: Ended keyword: Compare JSON    ${parent_dir_path}${tc_020_json}    ${response.json()}
+2025-10-30 22:01:45,581  INFO: Ended test case: robot.running.TestCase(name='TC020')

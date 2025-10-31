@@ -1,0 +1,399 @@
+{
+    "page": 1,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/gkNAufZEHbKXGyAs8HJGImi4oLn.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1571376,
+            "original_language": "es",
+            "original_title": "When the sun hits",
+            "overview": "",
+            "popularity": 0.0,
+            "poster_path": "/1gdzidXWxruMhgp1mfaRriRtKx7.jpg",
+            "release_date": "2099-12-31",
+            "title": "When the sun hits",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1546066,
+            "original_language": "en",
+            "original_title": "THREEFUTURES",
+            "overview": "Three friends, three futures and three finals.",
+            "popularity": 0.0554,
+            "poster_path": "/wBOobzTXiE3KKuZmttT1V7SJwze.jpg",
+            "release_date": "2036-07-18",
+            "title": "THREEFUTURES",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                10402,
+                35,
+                14,
+                28
+            ],
+            "id": 1563342,
+            "original_language": "es",
+            "original_title": "El DJtola : Una Ultima Batalla",
+            "overview": "",
+            "popularity": 0.0741,
+            "poster_path": "/kvfdtxlOXqhI5ZvZHb2zNlgn2qs.jpg",
+            "release_date": "2035-07-21",
+            "title": "El DJtola : Una Ultima Batalla",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                12,
+                878,
+                14
+            ],
+            "id": 393209,
+            "original_language": "en",
+            "original_title": "Avatar 5",
+            "overview": "The fifth installment of the Avatar franchise.",
+            "popularity": 3.7061,
+            "poster_path": "/rtmmvqkIC5zDMEd638Es2woxbz8.jpg",
+            "release_date": "2031-12-17",
+            "title": "Avatar 5",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AokxYLUcv45p81t8nFo7mB0qZJ2.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1535307,
+            "original_language": "en",
+            "original_title": "An Unexpected Legacy: The Impact of Roary the Racing Car",
+            "overview": "This documentary teaches people how Roary the Racing Car was made, cancelled and preserved.",
+            "popularity": 0.1042,
+            "poster_path": "/dxN9a8Opo9pP2kCFhfUTpYRwpde.jpg",
+            "release_date": "2030-12-06",
+            "title": "An Unexpected Legacy: The Impact of Roary the Racing Car",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1414585,
+            "original_language": "en",
+            "original_title": "The Black Casket",
+            "overview": "In the house he sleeps in, a boy see's a black casket his family refuses to explain. Instead of staying silent, the boy kept asking. The casket mysteriously opens one night, a lady emerges, and his cries for help go unanswered. Never Ask About The Black Casket, Because The Lady inside of it could come out.",
+            "popularity": 0.1229,
+            "poster_path": "/wMbWZSSRxlwDAmOSqDV5upiulbS.jpg",
+            "release_date": "2030-01-01",
+            "title": "The Black Casket",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                878,
+                12,
+                14
+            ],
+            "id": 216527,
+            "original_language": "en",
+            "original_title": "Avatar 4",
+            "overview": "The fourth installment of the Avatar franchise.",
+            "popularity": 4.4646,
+            "poster_path": "/qzMYKnT4MG1d0gnhwytr4cKhUvS.jpg",
+            "release_date": "2029-12-19",
+            "title": "Avatar 4",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                53,
+                18
+            ],
+            "id": 1519581,
+            "original_language": "en",
+            "original_title": "Belial' Susurrus",
+            "overview": "When James brings a mysterious artifact into his apartment, it stirs unease among his roommates\u2014one insists it\u2019s dangerous, the other shrugs it off. But as Belial\u2019s dark influence seeps in, tension brews, reality slips, and a simple disagreement spirals into something far darker.",
+            "popularity": 0.0892,
+            "poster_path": "/leVIEjfFMvug3IXOlT6RfRgtvFT.jpg",
+            "release_date": "2029-05-26",
+            "title": "Belial' Susurrus",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9FBBZUWZxVTNjbgFWTe1YsHvHnM.jpg",
+            "genre_ids": [
+                18,
+                10749,
+                10751,
+                80,
+                10752
+            ],
+            "id": 1563335,
+            "original_language": "en",
+            "original_title": "A Version of You (As Sons, Daughters, and Lovers)",
+            "overview": "In the vibrant, ever-shifting landscape of modern Philippines, A Version of You follows the lives of sons, daughters, and lovers bound by love, duty, and the ghosts of patriarchy. Weaving through the neon pulse of Manila and the quiet ache of the provinces, their stories confront the men who made and broke them, the mothers who passed on their silence, and the fragile truths that shape identity. Both elegy and rebellion, the film explores what it means to love and become in a nation still healing from the hands that raised it.",
+            "popularity": 0.6151,
+            "poster_path": "/jgOYorRPWzLWlXvHH6JCujJ8zOx.jpg",
+            "release_date": "2029-02-25",
+            "title": "A Version of You (As Sons, Daughters, and Lovers)",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                9648,
+                18,
+                53
+            ],
+            "id": 1514972,
+            "original_language": "en",
+            "original_title": "Who's Rowan?",
+            "overview": "A mystery film about a loner kid who suddenly goes missing in a town where not a single soul cares about him. That is, except for two students who have certain... interesting ties to the child.",
+            "popularity": 0.0544,
+            "poster_path": null,
+            "release_date": "2029-02-14",
+            "title": "Who's Rowan?",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1492194,
+            "original_language": "fr",
+            "original_title": "Rayons",
+            "overview": "A senior girl teenager is about to kill hersfelf.",
+            "popularity": 0.3977,
+            "poster_path": null,
+            "release_date": "2028-12-27",
+            "title": "Rayons",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                10770,
+                16
+            ],
+            "id": 1549389,
+            "original_language": "pt",
+            "original_title": "A Verry Verry Special Christmas Moon & Jeff",
+            "overview": "",
+            "popularity": 0.0421,
+            "poster_path": "/wpSqtVXuKvHbECePiNHg6IQilr8.jpg",
+            "release_date": "2028-12-25",
+            "title": "A Verry Verry Special Christmas Moon & Jeff",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aAU7G5R7gLiWb1oTvLNLkSP9pkR.jpg",
+            "genre_ids": [
+                16,
+                14,
+                878
+            ],
+            "id": 1138526,
+            "original_language": "en",
+            "original_title": "The Lunar Chronicles",
+            "overview": "Once upon a time, in the future, Grimm\u2019s heroines and heroes join forces in an epic sci-fi fairy tale that challenges everything we think we know about their stories to reframe how we face an uncertain future with hope.",
+            "popularity": 2.5068,
+            "poster_path": "/uHetNUxDujMrd9C4OYkmN2WidNM.jpg",
+            "release_date": "2028-11-02",
+            "title": "The Lunar Chronicles",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                53
+            ],
+            "id": 1463621,
+            "original_language": "en",
+            "original_title": "Welts",
+            "overview": "A group of troubled youths plot to murder the sadistic bully who has been ruining their lives.",
+            "popularity": 0.0949,
+            "poster_path": null,
+            "release_date": "2028-10-27",
+            "title": "Welts",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ijVq9LswDKKHKnXFnMJpR5J1gVW.jpg",
+            "genre_ids": [
+                53,
+                28,
+                9648
+            ],
+            "id": 1390328,
+            "original_language": "hi",
+            "original_title": "VANN TURN",
+            "overview": "Vann Turn follows the riveting journey of an intense drama set in a world where survival is a constant battle. The film explores the lives of its characters as they face unforeseen challenges, with their destinies intertwining in a web of suspense and intrigue. A group of individuals finds themselves trapped in an unforgiving situation, where every decision could be their last. As secrets unfold and truths come to light, the boundaries between right and wrong blur, leading to shocking consequences. Set against a backdrop of power struggles, deceit, and personal vendettas, Vann Turn pushes its characters to their breaking points. The film is directed by Harsh Gogi, known for his ability to create suspenseful narratives, and promises a gripping experience that keeps the audience on the edge of their seats.",
+            "popularity": 0.1918,
+            "poster_path": "/vTHW2s3blUtHRBeCZZ4ejn1dZau.jpg",
+            "release_date": "2028-10-20",
+            "title": "VANN TURN",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                28,
+                35,
+                27
+            ],
+            "id": 1411095,
+            "original_language": "hi",
+            "original_title": "\u0926\u0942\u0938\u0930\u093e \u092e\u0939\u093e\u092f\u0941\u0926\u094d\u0927",
+            "overview": "The eleventh installment in the Maddock Supernatural Cinematic Universe. Plot TBA.",
+            "popularity": 3.334,
+            "poster_path": "/mCLrSZl4ROUPlDv8VFFVQzTGQQU.jpg",
+            "release_date": "2028-10-18",
+            "title": "Doosara Mahayudh",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                35,
+                28
+            ],
+            "id": 1411093,
+            "original_language": "hi",
+            "original_title": "\u092a\u0939\u0932\u093e \u092e\u0939\u093e\u092f\u0941\u0926\u094d\u0927",
+            "overview": "The tenth installment in the Maddock Supernatural Cinematic Universe. Plot TBA.",
+            "popularity": 4.1909,
+            "poster_path": "/mCLrSZl4ROUPlDv8VFFVQzTGQQU.jpg",
+            "release_date": "2028-08-11",
+            "title": "Pehla Mahayudh",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                28,
+                12,
+                878
+            ],
+            "id": 1423654,
+            "original_language": "pl",
+            "original_title": "The Luz",
+            "overview": "",
+            "popularity": 0.1009,
+            "poster_path": "/wBBLXFpotWlLdQkpu8iX82glcPZ.jpg",
+            "release_date": "2028-07-28",
+            "title": "The Luz",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10751,
+                16,
+                35,
+                10770
+            ],
+            "id": 1522123,
+            "original_language": "en",
+            "original_title": "The Bob And Larry Movie",
+            "overview": "A prequel to the 1993 faith-based animated children's show \"VeggieTales\" starring Bob and Larry.",
+            "popularity": 0.1177,
+            "poster_path": null,
+            "release_date": "2028-07-22",
+            "title": "The Bob And Larry Movie",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 615127,
+            "original_language": "en",
+            "original_title": "Hello Kitty",
+            "overview": "An animated feature film based on the Hello Kitty character. Plot TBA.",
+            "popularity": 1.1804,
+            "poster_path": "/nItu2O643v0JMk02Y1jkd9KtMvx.jpg",
+            "release_date": "2028-07-21",
+            "title": "Hello Kitty",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        }
+    ],
+    "total_pages": 53351,
+    "total_results": 1067015
+}

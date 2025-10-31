@@ -1,0 +1,47 @@
+2025-10-30 22:00:16,059  INFO: Started test case: TC024
+2025-10-30 22:00:16,060  INFO: Started keyword: ${response}    Send Get Request    ${session_name}    /search/movie?query=$&page=1&api_key=add494e96808c55b3ee7f940c9d5e5b6
+2025-10-30 22:00:16,061  INFO: Started keyword: ${request_headers}    Create Dictionary    Content-Type=application/json
+2025-10-30 22:00:16,061  INFO: ${request_headers} = {'Content-Type': 'application/json'}
+2025-10-30 22:00:16,061  INFO: Ended keyword: ${request_headers}    Create Dictionary    Content-Type=application/json
+2025-10-30 22:00:16,062  INFO: Started keyword: Run Keyword If    '${authorization_key}' != 'None'    Set To Dictionary    ${request_headers}    Authorization=${authorization_key}
+2025-10-30 22:00:16,062  INFO: Ended keyword: Run Keyword If    '${authorization_key}' != 'None'    Set To Dictionary    ${request_headers}    Authorization=${authorization_key}
+2025-10-30 22:00:16,063  INFO: Started keyword: Run Keyword If    '${app_key}' != 'None'    Set To Dictionary    ${request_headers}    ${app_key}=${app_value}
+2025-10-30 22:00:16,063  INFO: Ended keyword: Run Keyword If    '${app_key}' != 'None'    Set To Dictionary    ${request_headers}    ${app_key}=${app_value}
+2025-10-30 22:00:16,063  INFO: Started keyword: ${response}    RequestsLibrary.GET On Session    alias=${session_name }    url=${uri}    headers=${request_headers}    expected_status=${response_code}
+2025-10-30 22:00:16,332  INFO: GET Request : url=https://api.themoviedb.org/3/search/movie?query=$&page=1&api_key=add494e96808c55b3ee7f940c9d5e5b6 
+ path_url=/3/search/movie?query=$&page=1&api_key=add494e96808c55b3ee7f940c9d5e5b6 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json'} 
+ body=None 
+ 
+2025-10-30 22:00:16,332  INFO: GET Response : url=https://api.themoviedb.org/3/search/movie?query=$&page=1&api_key=add494e96808c55b3ee7f940c9d5e5b6 
+ status=200, reason=OK 
+ headers={'Content-Type': 'application/json;charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Date': 'Thu, 30 Oct 2025 14:07:03 GMT', 'Content-Encoding': 'gzip', 'Server': 'openresty', 'Cache-Control': 'public, max-age=21461', 'x-memc': 'HIT', 'x-memc-key': '01d90a311a471f1775a5e8948c8015f876cf0f115329a737e95675b624cc5498', 'x-memc-age': '5509', 'x-memc-expires': '21461', 'x-az': 'us-east-1a', 'x-task-id': 'f28041844f804908bb06a7c1ad8ff322', 'ETag': 'W/"a97c2a812ee97650e93ebd7e7253384b"', 'Vary': 'accept-encoding, Origin', 'X-Cache': 'Hit from cloudfront', 'Via': '1.1 ee9e74aa165640fe89023fa69596dbd2.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'VIE50-P4', 'Alt-Svc': 'h3=":443"; ma=86400', 'X-Amz-Cf-Id': 'VwU2Spw-50ITLqcTnIOIXDqlo32hpvUzLp2XD808coiK0YWw0mnXsg==', 'Age': '8593'} 
+ body={"page":1,"results":[{"adult":false,"backdrop_path":"/sPFpJ9vpVdFGSnINvvUFsNpjxQL.jpg","genre_ids":[35,80,18],"id":31644,"original_language":"en","original_title":"$","overview":"A bank security expert plots with a call girl to rob the safety deposit boxes of three very different criminals from a high-tech bank in Hamburg.","popularity":3.6018,"poster_path":"/3cbc323a4VlTHFIU4nGWccwvNHG.jpg","release_date":"1971-12-15","title":"$","video":false,"vote_average":6.052,"vote_count":58}],"total_pages":1,"total_results":1} 
+ 
+2025-10-30 22:00:16,332  INFO: C:\Workspace\.venv\lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'api.themoviedb.org'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+2025-10-30 22:00:16,333  INFO: ${response} = <Response [200]>
+2025-10-30 22:00:16,333  INFO: Ended keyword: ${response}    RequestsLibrary.GET On Session    alias=${session_name }    url=${uri}    headers=${request_headers}    expected_status=${response_code}
+2025-10-30 22:00:16,333  INFO: Started keyword: Log    ${response.content}
+2025-10-30 22:00:16,334  INFO: {"page":1,"results":[{"adult":false,"backdrop_path":"/sPFpJ9vpVdFGSnINvvUFsNpjxQL.jpg","genre_ids":[35,80,18],"id":31644,"original_language":"en","original_title":"$","overview":"A bank security expert plots with a call girl to rob the safety deposit boxes of three very different criminals from a high-tech bank in Hamburg.","popularity":3.6018,"poster_path":"/3cbc323a4VlTHFIU4nGWccwvNHG.jpg","release_date":"1971-12-15","title":"$","video":false,"vote_average":6.052,"vote_count":58}],"total_pages":1,"total_results":1}
+2025-10-30 22:00:16,334  INFO: Ended keyword: Log    ${response.content}
+2025-10-30 22:00:16,335  INFO: ${response} = <Response [200]>
+2025-10-30 22:00:16,335  INFO: Ended keyword: ${response}    Send Get Request    ${session_name}    /search/movie?query=$&page=1&api_key=add494e96808c55b3ee7f940c9d5e5b6
+2025-10-30 22:00:16,335  INFO: Started keyword: Compare Schema    ${response.json()}    ${parent_dir_path}${tc_024_schema}
+2025-10-30 22:00:16,337  INFO: Started keyword: Run Keyword And Continue On Failure    Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:00:16,337  INFO: Started keyword: Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:00:16,346  INFO: Ended keyword: Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:00:16,346  INFO: Ended keyword: Run Keyword And Continue On Failure    Validate Json By Schema File    ${response_content}    ${schema_file_name}
+2025-10-30 22:00:16,346  INFO: Ended keyword: Compare Schema    ${response.json()}    ${parent_dir_path}${tc_024_schema}
+2025-10-30 22:00:16,347  INFO: Started keyword: Compare JSON    ${parent_dir_path}${tc_024_json}    ${response.json()}
+2025-10-30 22:00:16,348  INFO: Started keyword: ${actual_json}    Load Json From File    ${actual_json}
+2025-10-30 22:00:16,348  INFO: ${actual_json} = {'page': 1, 'results': [{'adult': False, 'backdrop_path': '/sPFpJ9vpVdFGSnINvvUFsNpjxQL.jpg', 'genre_ids': [35, 80, 18], 'id': 31644, 'original_language': 'en', 'original_title': '$', 'overview': 'A b...
+2025-10-30 22:00:16,348  INFO: Ended keyword: ${actual_json}    Load Json From File    ${actual_json}
+2025-10-30 22:00:16,349  INFO: Started keyword: Remove From Dictionary    ${actual_json}    ${key}
+2025-10-30 22:00:16,349  INFO: Ended keyword: Remove From Dictionary    ${actual_json}    ${key}
+2025-10-30 22:00:16,349  INFO: Started keyword: Remove From Dictionary    ${expected_json}    ${key}
+2025-10-30 22:00:16,349  INFO: Ended keyword: Remove From Dictionary    ${expected_json}    ${key}
+2025-10-30 22:00:16,349  INFO: Started keyword: Dictionaries Should Be Equal    ${actual_json}    ${expected_json}
+2025-10-30 22:00:16,349  INFO: Ended keyword: Dictionaries Should Be Equal    ${actual_json}    ${expected_json}
+2025-10-30 22:00:16,349  INFO: Ended keyword: Compare JSON    ${parent_dir_path}${tc_024_json}    ${response.json()}
+2025-10-30 22:00:16,350  INFO: Ended test case: robot.running.TestCase(name='TC024')

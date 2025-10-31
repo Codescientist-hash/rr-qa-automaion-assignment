@@ -1,0 +1,390 @@
+{
+    "page": 1,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1499837,
+            "original_language": "es",
+            "original_title": "Fantasmagor\u00eda",
+            "overview": "Professor Jorge Ollot and Dr. Iris de Miguel have gathered a group of people, carefully chosen, with whom they will be isolated for a week in a secluded house. Their intention? To demonstrate that the paranormal exists, but that it is our own mind that provokes it.",
+            "popularity": 64.132,
+            "poster_path": "/rJwBLXG4MXi3uPxb9pu0d0Dtlnt.jpg",
+            "release_date": "",
+            "title": "Fantasmagor\u00eda",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/e0Z7TWHJrd7vk4kKS9HoxmHaake.jpg",
+            "genre_ids": [
+                28,
+                878
+            ],
+            "id": 1242898,
+            "original_language": "en",
+            "original_title": "Predator: Badlands",
+            "overview": "Cast out from his clan, a young Predator finds an unlikely ally in a damaged android and embarks on a treacherous journey in search of the ultimate adversary.",
+            "popularity": 43.2206,
+            "poster_path": "/pHpq9yNUIo6aDoCXEBzjSolywgz.jpg",
+            "release_date": "2025-11-05",
+            "title": "Predator: Badlands",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/p01Z50Sb0NYLustx0L1IY9nsdWO.jpg",
+            "genre_ids": [
+                10751,
+                35,
+                12,
+                16,
+                9648
+            ],
+            "id": 1084242,
+            "original_language": "en",
+            "original_title": "Zootopia 2",
+            "overview": "After cracking the biggest case in Zootopia's history, rookie cops Judy Hopps and Nick Wilde find their partnership isn't as solid as they thought when Chief Bogo orders them to join the Partners in Crisis counseling program. But it doesn't take long for their partnership to be put to the ultimate test when they find themselves on the twisting trail of a mystery tied to the arrival of a venomous snake in the animal metropolis.",
+            "popularity": 43.9895,
+            "poster_path": "/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+            "release_date": "2025-11-26",
+            "title": "Zootopia 2",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/duu9Qpfq4IgftWG1HMXCwIdw7n5.jpg",
+            "genre_ids": [
+                10402,
+                14,
+                12,
+                10751
+            ],
+            "id": 742070,
+            "original_language": "ru",
+            "original_title": "\u0414\u0435\u0432\u043e\u0447\u043a\u0430 \u041d\u0438\u043d\u0430 \u0438 \u043f\u043e\u0445\u0438\u0442\u0438\u0442\u0435\u043b\u0438 \u043f\u0438\u0430\u043d\u0438\u043d\u043e",
+            "overview": "Eight-year-old Nina is an impulsive and emotional girl, quickly igniting ideas and dropping them halfway. Nina would probably have abandoned her new hobby - music - too, but a strange thing happened: the instrument began to behave defiantly, play by itself and provoke the hostess in every possible way. And soon Nina was completely kidnapped along with him. The villains plan to subjugate the world with the help of the piano.",
+            "popularity": 36.2816,
+            "poster_path": "/llIZc9lJrVlrtQkKtI1X8FuuvrZ.jpg",
+            "release_date": "2023-08-31",
+            "title": "Little Nina & The Piano Thieves",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/e1U09ETKN4UV1AfVhuRvtpM5JLZ.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 1130044,
+            "original_language": "es",
+            "original_title": "Un paseo por el Borne",
+            "overview": "Mart\u00edn always wanted to be a film director, but until now he has not been able to fulfill his dream. After living in Madrid for a while, he returns to his native Mallorca to teach a course on the seventh art. His five students will give him back the hope he lost a long time ago and together they will join forces and passion to start a joint project. A priori insignificant course, but one that will change the lives of all of them.",
+            "popularity": 28.7885,
+            "poster_path": "/1joRjD8XxNoDVaefhSQbbTzmiCU.jpg",
+            "release_date": "2024-07-25",
+            "title": "Un paseo por el Borne",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pN3eaCl3sqwrerU8UNdp40F2mK0.jpg",
+            "genre_ids": [
+                878,
+                12,
+                14
+            ],
+            "id": 83533,
+            "original_language": "en",
+            "original_title": "Avatar: Fire and Ash",
+            "overview": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits.",
+            "popularity": 22.7822,
+            "poster_path": "/5bxrxnRaxZooBAxgUVBZ13dpzC7.jpg",
+            "release_date": "2025-12-17",
+            "title": "Avatar: Fire and Ash",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/y6lSJean1Q103TymChBKig231Fy.jpg",
+            "genre_ids": [
+                35,
+                10749,
+                10402
+            ],
+            "id": 1256724,
+            "original_language": "ru",
+            "original_title": "\u041c\u0435\u0436\u0434\u0443 \u043d\u0430\u043c\u0438 \u043b\u0435\u0442\u043e",
+            "overview": "It's 1999. Sasha and his parents spend their summer holiday in a sanatorium, where he gets the titular role in an amateur musical production of Orpheus and Eurydice. He is paired with Polina, an employee of the sanatorium and a local beauty. Sasha falls in love with a girl and, without realizing it, drags himself and his family into an unequal battle with the manager of the sanatorium Misha, who does not hesitate to use any leverage so that Polina stays with him.",
+            "popularity": 23.3858,
+            "poster_path": "/mLexOoATn0WIR8rIAfjAGaUBLcL.jpg",
+            "release_date": "2024-02-14",
+            "title": "The Summer of Our Love",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/l8pwO23MCvqYumzozpxynCNfck1.jpg",
+            "genre_ids": [
+                10749,
+                14,
+                12
+            ],
+            "id": 967941,
+            "original_language": "en",
+            "original_title": "Wicked: For Good",
+            "overview": "As an angry mob rises against the Wicked Witch, Glinda and Elphaba will need to come together one final time. With their singular friendship now the fulcrum of their futures, they will need to truly see each other, with honesty and empathy, if they are to change themselves, and all of Oz, for good.",
+            "popularity": 24.7525,
+            "poster_path": "/si9tolnefLSUKaqQEGz1bWArOaL.jpg",
+            "release_date": "2025-11-19",
+            "title": "Wicked: For Good",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ufqytAlziHq5pljKByGJ8IKhtEZ.jpg",
+            "genre_ids": [
+                53,
+                80,
+                9648
+            ],
+            "id": 425274,
+            "original_language": "en",
+            "original_title": "Now You See Me: Now You Don't",
+            "overview": "The Four Horsemen return along with a new generation of illusionists performing mind-melding twists, turns, surprises, and magic unlike anything ever captured on film.",
+            "popularity": 19.3292,
+            "poster_path": "/oD3Eey4e4Z259XLm3eD3WGcoJAh.jpg",
+            "release_date": "2025-11-12",
+            "title": "Now You See Me: Now You Don't",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1498658,
+            "original_language": "it",
+            "original_title": "Mantis",
+            "overview": "Inside an apartment in Milan, two gay boys talk about their feelings towards dating apps.",
+            "popularity": 18.1832,
+            "poster_path": "/AvoOuMkzckcd9eozRnoZlpfY12A.jpg",
+            "release_date": "2025-09-19",
+            "title": "Mantis",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ewKj6xpw29HrnLq4j5jN3kOj1pP.jpg",
+            "genre_ids": [
+                28,
+                53,
+                878
+            ],
+            "id": 798645,
+            "original_language": "en",
+            "original_title": "The Running Man",
+            "overview": "Desperate to save his sick daughter, working-class Ben Richards is convinced by The Running Man's charming but ruthless producer to enter the deadly competition game as a last resort. But Ben's defiance, instincts, and grit turn him into an unexpected fan favorite - and a threat to the entire system. As ratings skyrocket, so does the danger, and Ben must outwit not just the Hunters, but a nation addicted to watching him fall.",
+            "popularity": 15.988,
+            "poster_path": "/bnGKTYXVkQp0TKWRfAvTTY1y2XC.jpg",
+            "release_date": "2025-11-12",
+            "title": "The Running Man",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1566841,
+            "original_language": "en",
+            "original_title": "Denzel Washington: Falling Forward",
+            "overview": "The guts to fail and the aptitude to succeed. From humble beginnings, Oscar-winning Denzel Washington's astonishing career has evolved from playing a TV doctor, classic revivals on Broadway, to ringing the box office with Hollywood hits.",
+            "popularity": 12.8469,
+            "poster_path": "/s957ItI2gF9hDFIo1dGaVIK4DIy.jpg",
+            "release_date": "2025-10-20",
+            "title": "Denzel Washington: Falling Forward",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/s4EPSbpbnf20oWq64lKRn28Yx7J.jpg",
+            "genre_ids": [
+                878
+            ],
+            "id": 1003596,
+            "original_language": "en",
+            "original_title": "Avengers: Doomsday",
+            "overview": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+            "popularity": 12.3517,
+            "poster_path": "/6eB2oh1SplddsZYCdayrIdrIGLd.jpg",
+            "release_date": "2026-12-17",
+            "title": "Avengers: Doomsday",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1336473,
+            "original_language": "en",
+            "original_title": "Cholo Zombies",
+            "overview": "A possessed artifact is traced back to Dr. Blackmist as a zombie virus engulfs SoCal, pitting a local man and a sheriff against an undead plague.",
+            "popularity": 9.3707,
+            "poster_path": "/hvZ4maBvXuen1wTEXFx7zzMpQ3u.jpg",
+            "release_date": "2024-08-20",
+            "title": "Cholo Zombies",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                27,
+                53
+            ],
+            "id": 1215106,
+            "original_language": "th",
+            "original_title": "\u0e2b\u0e21\u0e39\u0e48\u0e1a\u0e49\u0e32\u0e19\u0e42\u0e04-\u0e01\u0e30\u0e42\u0e2b\u0e25\u0e01",
+            "overview": "A terrifying serial murder spree grips Kogaloak village, with horrific injuries on male victims. Police face local legends and hidden secrets as they investigate. The latest victim, is taken for autopsy, intensifying fear. Officer and his team conduct a covert investigation, but the death toll rises. Villagers suspect newcomers have awakened a vengeful ghost. Is it real or a clever killer?",
+            "popularity": 13.6234,
+            "poster_path": "/sptuNzJYWQG05n5BpJAlbYp8aD6.jpg",
+            "release_date": "2025-11-06",
+            "title": "Kogaloak : The Ghastly Village",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9NnCSYsAe4wcGVl1kxCMvhnkgZD.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1529498,
+            "original_language": "en",
+            "original_title": "Codebreaker Alan Turing Persecution Of A Genius",
+            "overview": "The highs and lows of Alan Turing's life, tracking his extraordinary accomplishments, his government persecution through to his tragic death in 1954. In the last 18 months of his short life, Turing visited a psychiatrist, Dr. Franz Greenbaum, who tried to help him. Each therapy session in this drama documentary is based on real events. The conversations between Turing and Greenbaum explore the pivotal moments in his controversial life and examine the pressures that may have contributed to his early death. The film also includes the testimony of people who actually knew and remember Turing. Plus, this film features interviews with contemporary experts from the world of technology and high science including Apple co-founder Steve Wozniak. These contributors bring Turing's exciting impact up to the present day, explaining why, in many ways, modern technology has only just begun to explore the potential of Turing's ideas.",
+            "popularity": 13.1831,
+            "poster_path": "/8D9B5o7AjZbJnmit1GqEU5sY441.jpg",
+            "release_date": "2014-04-01",
+            "title": "Codebreaker Alan Turing Persecution Of A Genius",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                28,
+                80,
+                53
+            ],
+            "id": 755679,
+            "original_language": "en",
+            "original_title": "Fast X: Part 2",
+            "overview": "The eleventh installment in The Fast Saga, and a direct sequel to \"Fast X\".",
+            "popularity": 10.5657,
+            "poster_path": "/lD8V3DBban95Mxz4sjuA81Tw771.jpg",
+            "release_date": "",
+            "title": "Fast X: Part 2",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1560650,
+            "original_language": "en",
+            "original_title": "Adopted 2",
+            "overview": "After secretly escaping a psychiatric hospital, a troubled young boy is welcomed by a grieving family-until their home becomes his killing ground.",
+            "popularity": 9.2789,
+            "poster_path": "/ApmGXLfnw93k3vGuHuLskxIzj2h.jpg",
+            "release_date": "2025-10-10",
+            "title": "Adopted 2",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10402,
+                35
+            ],
+            "id": 887880,
+            "original_language": "cn",
+            "original_title": "\u4ee3\u4ee3\u626d\u7d0b\u67f4",
+            "overview": "Fat Kau (Leung Sing-por) and his wife (Ma Siu-ying) are not on the best terms with their fierce daughter-in-law Tang (Tam Lan-hing).  It is their secret wish that their grandson Kim-kwong (Yam Kim-fai) would marry an ill-tempered woman\u2014it would be, Kau and Lee think, poetic justice for Tang to have a taste of her own medicine.  But to their disappointment, the granddaughter-in-law Yu-chu (Law Yim-hing) turns out to be meek and understanding.  Kau and his wife therefore tricks Yu-chu into starting a quarrel with Tang.  Rich in intricate details of everyday life, the film depicts a witty battle between vivid characters, and is a comedic portrayal of the relationship between mother and daughter-in-law through three generations.",
+            "popularity": 6.5825,
+            "poster_path": null,
+            "release_date": "1960-02-24",
+            "title": "The Stubborn Generations",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/laQfogDRaIsm0bAHhmXVw9u4Ehp.jpg",
+            "genre_ids": [
+                10749
+            ],
+            "id": 1010822,
+            "original_language": "zh",
+            "original_title": "Misty (Duplicated)",
+            "overview": "",
+            "popularity": 10.7195,
+            "poster_path": "/AbzaKjD0JSCFIOoptZ84azDHc4N.jpg",
+            "release_date": "1992-11-05",
+            "title": "Misty (Duplicated)",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        }
+    ],
+    "total_pages": 34022,
+    "total_results": 680423
+}

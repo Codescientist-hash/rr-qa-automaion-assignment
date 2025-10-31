@@ -1,0 +1,27 @@
+{
+    "page": 1,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/sPFpJ9vpVdFGSnINvvUFsNpjxQL.jpg",
+            "genre_ids": [
+                35,
+                80,
+                18
+            ],
+            "id": 31644,
+            "original_language": "en",
+            "original_title": "$",
+            "overview": "A bank security expert plots with a call girl to rob the safety deposit boxes of three very different criminals from a high-tech bank in Hamburg.",
+            "popularity": 3.6018,
+            "poster_path": "/3cbc323a4VlTHFIU4nGWccwvNHG.jpg",
+            "release_date": "1971-12-15",
+            "title": "$",
+            "video": false,
+            "vote_average": 6.052,
+            "vote_count": 58
+        }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+}
